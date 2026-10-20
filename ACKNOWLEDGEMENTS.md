@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-060: Proof of Efficacy Mapping to the Google Secure AI Framework (SAIF)
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
